@@ -1,0 +1,1 @@
+i dont know what i dont know and dont have the knowage to ask good questions
